@@ -129,7 +129,6 @@ GameObject:
   m_Component:
   - component: {fileID: 118376546}
   - component: {fileID: 118376545}
-  - component: {fileID: 118376544}
   - component: {fileID: 118376543}
   - component: {fileID: 118376547}
   - component: {fileID: 118376549}
@@ -168,19 +167,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &118376544
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 118376542}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f52d1e5345c395641b482217c8804ff9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.CameraSwitcher
-  m_Cameras: []
 --- !u!212 &118376545
 SpriteRenderer:
   serializedVersion: 3
@@ -329,7 +315,6 @@ GameObject:
   m_Component:
   - component: {fileID: 224440405}
   - component: {fileID: 224440404}
-  - component: {fileID: 224440403}
   - component: {fileID: 224440402}
   - component: {fileID: 224440401}
   - component: {fileID: 224440407}
@@ -382,19 +367,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &224440403
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 224440400}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f52d1e5345c395641b482217c8804ff9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.CameraSwitcher
-  m_Cameras: []
 --- !u!212 &224440404
 SpriteRenderer:
   serializedVersion: 3
@@ -560,7 +532,6 @@ GameObject:
   m_Component:
   - component: {fileID: 814415376}
   - component: {fileID: 814415375}
-  - component: {fileID: 814415374}
   - component: {fileID: 814415373}
   - component: {fileID: 814415372}
   - component: {fileID: 814415378}
@@ -613,19 +584,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &814415374
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 814415371}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f52d1e5345c395641b482217c8804ff9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.CameraSwitcher
-  m_Cameras: []
 --- !u!212 &814415375
 SpriteRenderer:
   serializedVersion: 3
@@ -760,7 +718,6 @@ GameObject:
   m_Component:
   - component: {fileID: 900410427}
   - component: {fileID: 900410426}
-  - component: {fileID: 900410425}
   - component: {fileID: 900410424}
   - component: {fileID: 900410423}
   - component: {fileID: 900410429}
@@ -813,19 +770,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &900410425
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 900410422}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f52d1e5345c395641b482217c8804ff9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.CameraSwitcher
-  m_Cameras: []
 --- !u!212 &900410426
 SpriteRenderer:
   serializedVersion: 3
@@ -960,7 +904,6 @@ GameObject:
   m_Component:
   - component: {fileID: 936700140}
   - component: {fileID: 936700139}
-  - component: {fileID: 936700138}
   - component: {fileID: 936700137}
   - component: {fileID: 936700136}
   - component: {fileID: 936700142}
@@ -1013,19 +956,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &936700138
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 936700135}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f52d1e5345c395641b482217c8804ff9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.CameraSwitcher
-  m_Cameras: []
 --- !u!212 &936700139
 SpriteRenderer:
   serializedVersion: 3
@@ -1160,7 +1090,6 @@ GameObject:
   m_Component:
   - component: {fileID: 945896678}
   - component: {fileID: 945896677}
-  - component: {fileID: 945896676}
   - component: {fileID: 945896675}
   - component: {fileID: 945896674}
   - component: {fileID: 945896680}
@@ -1213,19 +1142,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &945896676
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 945896673}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f52d1e5345c395641b482217c8804ff9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.CameraSwitcher
-  m_Cameras: []
 --- !u!212 &945896677
 SpriteRenderer:
   serializedVersion: 3
@@ -1638,7 +1554,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1545693132}
   - component: {fileID: 1545693131}
-  - component: {fileID: 1545693130}
   - component: {fileID: 1545693129}
   - component: {fileID: 1545693128}
   - component: {fileID: 1545693134}
@@ -1691,19 +1606,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &1545693130
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1545693127}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f52d1e5345c395641b482217c8804ff9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.CameraSwitcher
-  m_Cameras: []
 --- !u!212 &1545693131
 SpriteRenderer:
   serializedVersion: 3
@@ -1838,7 +1740,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1752606234}
   - component: {fileID: 1752606233}
-  - component: {fileID: 1752606232}
   - component: {fileID: 1752606231}
   - component: {fileID: 1752606230}
   - component: {fileID: 1752606236}
@@ -1891,19 +1792,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &1752606232
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1752606229}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f52d1e5345c395641b482217c8804ff9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.CameraSwitcher
-  m_Cameras: []
 --- !u!212 &1752606233
 SpriteRenderer:
   serializedVersion: 3
@@ -2038,7 +1926,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1777448413}
   - component: {fileID: 1777448412}
-  - component: {fileID: 1777448411}
   - component: {fileID: 1777448410}
   - component: {fileID: 1777448409}
   - component: {fileID: 1777448415}
@@ -2091,19 +1978,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &1777448411
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1777448408}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f52d1e5345c395641b482217c8804ff9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.CameraSwitcher
-  m_Cameras: []
 --- !u!212 &1777448412
 SpriteRenderer:
   serializedVersion: 3
@@ -2289,7 +2163,7 @@ Camera:
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
-  orthographic: 1
+  orthographic: 0
   orthographic size: 5
   m_Depth: -1
   m_CullingMask:
@@ -2315,7 +2189,7 @@ Transform:
   m_GameObject: {fileID: 1948678066}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalPosition: {x: 0, y: 0, z: -8.57}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
