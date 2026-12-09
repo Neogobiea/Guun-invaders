@@ -14,5 +14,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Noel och Robin.unity
     guid: 6f9ef1a258e2b9b48920983ff8d6c6ad
+  - enabled: 1
+    path: Assets/Scenes/SettingsMenu.unity
+    guid: cd92a6fb1ae240647b971ba2c8cde94b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

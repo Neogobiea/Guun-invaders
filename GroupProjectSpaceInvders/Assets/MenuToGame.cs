@@ -8,4 +8,9 @@ public class MenuToGame : MonoBehaviour
         SceneManager.LoadScene("Noel och Robin");
     }
 
+    public void Settings()
+    {
+        SceneManager.LoadScene("SettingsMenu");
+    }
+
 }
