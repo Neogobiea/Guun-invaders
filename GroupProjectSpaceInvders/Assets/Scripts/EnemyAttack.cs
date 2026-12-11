@@ -9,9 +9,12 @@ public class EnemyAttack : MonoBehaviour
     [Header("stats")]
     [SerializeField] float timer;
     [SerializeField] GameObject LaserEnemy;
+    [SerializeField] float moveDown;
+
+    [SerializeField] GameObject Rigidbody2D;
     public void Attack()
     {
-
+        
     }
 
     private void FixedUpdate()
@@ -24,8 +27,8 @@ public class EnemyAttack : MonoBehaviour
             {
                 Instantiate(LaserEnemy);
             }
-
-
+            transform.position += Vector3.down * moveDown;
+           
         }
 
     }

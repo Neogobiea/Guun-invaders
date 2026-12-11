@@ -134,6 +134,7 @@ GameObject:
   - component: {fileID: 118376547}
   - component: {fileID: 118376549}
   - component: {fileID: 118376548}
+  - component: {fileID: 118376550}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -319,6 +320,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.93, y: 0.84}
   m_Direction: 0
+--- !u!114 &118376550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 118376542}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fd20b75606c7034bbc9250d32efcadd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  timer: 0
+  LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
 --- !u!1 &224440400
 GameObject:
   m_ObjectHideFlags: 0
@@ -334,6 +349,7 @@ GameObject:
   - component: {fileID: 224440401}
   - component: {fileID: 224440407}
   - component: {fileID: 224440406}
+  - component: {fileID: 224440408}
   m_Layer: 0
   m_Name: Enemy (2)
   m_TagString: Untagged
@@ -519,6 +535,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.93, y: 0.84}
   m_Direction: 0
+--- !u!114 &224440408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 224440400}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fd20b75606c7034bbc9250d32efcadd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  timer: 0
+  LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
 --- !u!1 &452974918
 GameObject:
   m_ObjectHideFlags: 0
@@ -565,6 +595,7 @@ GameObject:
   - component: {fileID: 814415372}
   - component: {fileID: 814415378}
   - component: {fileID: 814415377}
+  - component: {fileID: 814415379}
   m_Layer: 0
   m_Name: Enemy (6)
   m_TagString: Untagged
@@ -750,6 +781,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.93, y: 0.84}
   m_Direction: 0
+--- !u!114 &814415379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 814415371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fd20b75606c7034bbc9250d32efcadd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  timer: 0
+  LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
 --- !u!1 &900410422
 GameObject:
   m_ObjectHideFlags: 0
@@ -765,6 +810,7 @@ GameObject:
   - component: {fileID: 900410423}
   - component: {fileID: 900410429}
   - component: {fileID: 900410428}
+  - component: {fileID: 900410430}
   m_Layer: 0
   m_Name: Enemy (5)
   m_TagString: Untagged
@@ -950,6 +996,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.93, y: 0.84}
   m_Direction: 0
+--- !u!114 &900410430
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900410422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fd20b75606c7034bbc9250d32efcadd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  timer: 0
+  LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
 --- !u!1 &936700135
 GameObject:
   m_ObjectHideFlags: 0
@@ -965,6 +1025,7 @@ GameObject:
   - component: {fileID: 936700136}
   - component: {fileID: 936700142}
   - component: {fileID: 936700141}
+  - component: {fileID: 936700143}
   m_Layer: 0
   m_Name: Enemy (7)
   m_TagString: Untagged
@@ -1150,6 +1211,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.93, y: 0.84}
   m_Direction: 0
+--- !u!114 &936700143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 936700135}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fd20b75606c7034bbc9250d32efcadd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  timer: 0
+  LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
 --- !u!1 &945896673
 GameObject:
   m_ObjectHideFlags: 0
@@ -1165,6 +1240,7 @@ GameObject:
   - component: {fileID: 945896674}
   - component: {fileID: 945896680}
   - component: {fileID: 945896679}
+  - component: {fileID: 945896681}
   m_Layer: 0
   m_Name: Enemy (4)
   m_TagString: Untagged
@@ -1350,6 +1426,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.93, y: 0.84}
   m_Direction: 0
+--- !u!114 &945896681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 945896673}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fd20b75606c7034bbc9250d32efcadd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  timer: 0
+  LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
 --- !u!1 &1302223580
 GameObject:
   m_ObjectHideFlags: 0
@@ -1503,7 +1593,7 @@ GameObject:
   m_Layer: 3
   m_Name: Wall
   m_TagString: Wall
-  m_Icon: {fileID: 0}
+  m_Icon: {fileID: -964228994112308473, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -1643,6 +1733,7 @@ GameObject:
   - component: {fileID: 1545693128}
   - component: {fileID: 1545693134}
   - component: {fileID: 1545693133}
+  - component: {fileID: 1545693135}
   m_Layer: 0
   m_Name: Enemy (1)
   m_TagString: Untagged
@@ -1828,6 +1919,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.93, y: 0.84}
   m_Direction: 0
+--- !u!114 &1545693135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1545693127}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fd20b75606c7034bbc9250d32efcadd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  timer: 0
+  LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
 --- !u!1 &1752606229
 GameObject:
   m_ObjectHideFlags: 0
@@ -1843,6 +1948,7 @@ GameObject:
   - component: {fileID: 1752606230}
   - component: {fileID: 1752606236}
   - component: {fileID: 1752606235}
+  - component: {fileID: 1752606237}
   m_Layer: 0
   m_Name: Enemy (3)
   m_TagString: Untagged
@@ -2028,6 +2134,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.93, y: 0.84}
   m_Direction: 0
+--- !u!114 &1752606237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1752606229}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fd20b75606c7034bbc9250d32efcadd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  timer: 0
+  LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
 --- !u!1 &1777448408
 GameObject:
   m_ObjectHideFlags: 0
@@ -2043,6 +2163,7 @@ GameObject:
   - component: {fileID: 1777448409}
   - component: {fileID: 1777448415}
   - component: {fileID: 1777448414}
+  - component: {fileID: 1777448416}
   m_Layer: 0
   m_Name: Enemy (8)
   m_TagString: Untagged
@@ -2228,6 +2349,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.93, y: 0.84}
   m_Direction: 0
+--- !u!114 &1777448416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1777448408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fd20b75606c7034bbc9250d32efcadd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  timer: 0
+  LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
 --- !u!1 &1948678066
 GameObject:
   m_ObjectHideFlags: 0
