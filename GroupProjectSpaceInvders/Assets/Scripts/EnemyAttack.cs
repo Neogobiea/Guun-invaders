@@ -10,6 +10,7 @@ public class EnemyAttack : MonoBehaviour
     [SerializeField] float timer;
     [SerializeField] GameObject LaserEnemy;
     [SerializeField] float moveDown;
+    [SerializeField] float test;
 
     [SerializeField] GameObject Rigidbody2D;
     public void Attack()
