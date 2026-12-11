@@ -320,6 +320,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
+  moveDown: 0
+  Rigidbody2D: {fileID: 0}
 --- !u!1 &224440400
 GameObject:
   m_ObjectHideFlags: 0
@@ -521,6 +523,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
+  moveDown: 0
+  Rigidbody2D: {fileID: 0}
 --- !u!1 &452974918
 GameObject:
   m_ObjectHideFlags: 0
@@ -723,10 +727,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 679e0e101f4b6bf4bbf114fafbaa58eb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  moveSpeed: 5
+  moveSpeed: 7
   playerHp: 0
   playerRb: {fileID: 500463621}
   moveVector: {x: 0, y: 0}
+  laserPrefab: {fileID: 246632248001603016, guid: 332faadaa49f9e64292eaecc26b57878, type: 3}
 --- !u!114 &500463626
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -773,7 +778,19 @@ MonoBehaviour:
     m_ActionId: 6b444451-8a00-4d00-a97e-f47457f736a8
     m_ActionName: 'Player/Look[/Mouse/delta]'
   - m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 500463625}
+        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
+        m_MethodName: OnAttack
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
     m_ActionId: 6c2ab1b8-8984-453a-af3d-a3c78ae1679a
     m_ActionName: 'Player/Attack[/Mouse/leftButton,/Keyboard/enter]'
   - m_PersistentCalls:
@@ -1046,6 +1063,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
+  moveDown: 0
+  Rigidbody2D: {fileID: 0}
 --- !u!1 &900410422
 GameObject:
   m_ObjectHideFlags: 0
@@ -1247,6 +1266,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
+  moveDown: 0
+  Rigidbody2D: {fileID: 0}
 --- !u!1 &936700135
 GameObject:
   m_ObjectHideFlags: 0
@@ -1448,6 +1469,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
+  moveDown: 0
+  Rigidbody2D: {fileID: 0}
 --- !u!1 &945896673
 GameObject:
   m_ObjectHideFlags: 0
@@ -1649,6 +1672,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
+  moveDown: 0
+  Rigidbody2D: {fileID: 0}
 --- !u!1 &1302223580
 GameObject:
   m_ObjectHideFlags: 0
@@ -2128,6 +2153,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
+  moveDown: 0
+  Rigidbody2D: {fileID: 0}
 --- !u!1 &1752606229
 GameObject:
   m_ObjectHideFlags: 0
@@ -2329,6 +2356,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
+  moveDown: 0
+  Rigidbody2D: {fileID: 0}
 --- !u!1 &1777448408
 GameObject:
   m_ObjectHideFlags: 0
@@ -2530,6 +2559,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
+  moveDown: 0
+  Rigidbody2D: {fileID: 0}
 --- !u!1 &1948678066
 GameObject:
   m_ObjectHideFlags: 0
