@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1861793778305333636}
   - component: {fileID: 1808956144798620806}
   - component: {fileID: 2475630665260064495}
+  - component: {fileID: 2238252263893376178}
   m_Layer: 0
   m_Name: Player Laser
   m_TagString: Untagged
@@ -158,3 +159,18 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.09, y: 0.54}
   m_Direction: 0
+--- !u!114 &2238252263893376178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 246632248001603016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d62f3e0bdd5e6b04ba32ffa1d64198eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LazerBehaviour
+  speed: 10
+  lazerRb: {fileID: 1808956144798620806}
+  dmgAmount: 1

@@ -9,10 +9,13 @@ public class PlayerController : MonoBehaviour
     [SerializeField] int playerHp;
     [SerializeField] Rigidbody2D playerRb;
     [SerializeField] Vector2 moveVector;
+    [SerializeField] Rigidbody2D shootpoint;
 
     [Header("Player Attack")]
 
     [SerializeField] GameObject laserPrefab;
+
+    public float speed = 5f;
 
 
     private void Start()
@@ -35,7 +38,11 @@ public class PlayerController : MonoBehaviour
     public void OnAttack(InputAction.CallbackContext context)
     {
         if (context.performed)
+        {
             Instantiate(laserPrefab, transform.position, transform.rotation);
+        }
+        
+
     }
 
 

@@ -321,6 +321,7 @@ MonoBehaviour:
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
   moveDown: 0
+  test: 0
   Rigidbody2D: {fileID: 0}
 --- !u!1 &224440400
 GameObject:
@@ -524,7 +525,39 @@ MonoBehaviour:
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
   moveDown: 0
+  test: 0
   Rigidbody2D: {fileID: 0}
+--- !u!1 &284983792
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 284983793}
+  m_Layer: 0
+  m_Name: shootpoint
+  m_TagString: Untagged
+  m_Icon: {fileID: -5487077368411116049, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &284983793
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 284983792}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.007, y: 0.497, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 500463624}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &452974918
 GameObject:
   m_ObjectHideFlags: 0
@@ -712,7 +745,8 @@ Transform:
   m_LocalPosition: {x: 0.50123054, y: -1.8862648, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 284983793}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &500463625
@@ -731,7 +765,9 @@ MonoBehaviour:
   playerHp: 0
   playerRb: {fileID: 500463621}
   moveVector: {x: 0, y: 0}
+  shootpoint: {fileID: 0}
   laserPrefab: {fileID: 246632248001603016, guid: 332faadaa49f9e64292eaecc26b57878, type: 3}
+  speed: 5
 --- !u!114 &500463626
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1064,6 +1100,7 @@ MonoBehaviour:
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
   moveDown: 0
+  test: 0
   Rigidbody2D: {fileID: 0}
 --- !u!1 &900410422
 GameObject:
@@ -1267,6 +1304,7 @@ MonoBehaviour:
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
   moveDown: 0
+  test: 0
   Rigidbody2D: {fileID: 0}
 --- !u!1 &936700135
 GameObject:
@@ -1470,6 +1508,7 @@ MonoBehaviour:
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
   moveDown: 0
+  test: 0
   Rigidbody2D: {fileID: 0}
 --- !u!1 &945896673
 GameObject:
@@ -1673,6 +1712,7 @@ MonoBehaviour:
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
   moveDown: 0
+  test: 0
   Rigidbody2D: {fileID: 0}
 --- !u!1 &1302223580
 GameObject:
@@ -2154,6 +2194,7 @@ MonoBehaviour:
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
   moveDown: 0
+  test: 0
   Rigidbody2D: {fileID: 0}
 --- !u!1 &1752606229
 GameObject:
@@ -2357,6 +2398,7 @@ MonoBehaviour:
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
   moveDown: 0
+  test: 0
   Rigidbody2D: {fileID: 0}
 --- !u!1 &1777448408
 GameObject:
@@ -2560,6 +2602,7 @@ MonoBehaviour:
   timer: 0
   LaserEnemy: {fileID: 7534679503405648330, guid: 2cae48e82a192e346bdbae81e317cb93, type: 3}
   moveDown: 0
+  test: 0
   Rigidbody2D: {fileID: 0}
 --- !u!1 &1948678066
 GameObject:
